@@ -23,9 +23,18 @@ AURA listens to your voice, processes it through OpenAI's Whisper speech recogni
 - **Language:** C++ (Arduino), Python
 
 ## Project Structure
+
 AURA/
+
+
+
 ├── TFT_LCD_3.5inch_Arduino_Testing.ino   # Arduino sketch for LCD display and face animation
+
+
+
+
 ├── voice_to_arduino.py                    # Python script for voice capture and Whisper processing
+
 ## How to Run
 
 1. Upload the `.ino` file to your Arduino using Arduino IDE
